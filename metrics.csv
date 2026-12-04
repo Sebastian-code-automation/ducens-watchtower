@@ -443,3 +443,6 @@ date,sonde,cws_id,status,rating,installs,alert_flag
 2026-12-03,sonde-a-visibility,odhjoplggcgjmgicckgnaamelnmbdikl,ok,,4,1
 2026-12-03,sonde-b-geo-audit,oknlghbahobagkgcdahklmpnbnfelmnm,ok,,6,1
 2026-12-03,sonde-c-ecom,pcgaenelgkfkbggjnkcnemnipgfilekm,ok,,2,1
+2026-12-04,sonde-a-visibility,odhjoplggcgjmgicckgnaamelnmbdikl,ok,,3,1
+2026-12-04,sonde-b-geo-audit,oknlghbahobagkgcdahklmpnbnfelmnm,ok,,5,1
+2026-12-04,sonde-c-ecom,pcgaenelgkfkbggjnkcnemnipgfilekm,ok,,,1
