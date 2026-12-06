@@ -449,3 +449,6 @@ date,sonde,cws_id,status,rating,installs,alert_flag
 2026-12-05,sonde-a-visibility,odhjoplggcgjmgicckgnaamelnmbdikl,ok,,,1
 2026-12-05,sonde-b-geo-audit,oknlghbahobagkgcdahklmpnbnfelmnm,ok,,,1
 2026-12-05,sonde-c-ecom,pcgaenelgkfkbggjnkcnemnipgfilekm,ok,,,1
+2026-12-06,sonde-a-visibility,odhjoplggcgjmgicckgnaamelnmbdikl,ok,,3,1
+2026-12-06,sonde-b-geo-audit,oknlghbahobagkgcdahklmpnbnfelmnm,ok,,5,1
+2026-12-06,sonde-c-ecom,pcgaenelgkfkbggjnkcnemnipgfilekm,ok,,,1
