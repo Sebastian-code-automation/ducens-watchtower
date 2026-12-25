@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-24T14:41:21.132Z",
+  "updatedAt": "2026-12-25T14:34:05.047Z",
   "sondes": {
     "sonde-a-visibility": {
       "status": "alert",
-      "lastCheck": "2026-12-24",
+      "lastCheck": "2026-12-25",
       "rating": null,
       "installs": null
     },
     "sonde-b-geo-audit": {
       "status": "alert",
-      "lastCheck": "2026-12-24",
+      "lastCheck": "2026-12-25",
       "rating": null,
       "installs": null
     },
     "sonde-c-ecom": {
       "status": "alert",
-      "lastCheck": "2026-12-24",
+      "lastCheck": "2026-12-25",
       "rating": null,
       "installs": null
     }
